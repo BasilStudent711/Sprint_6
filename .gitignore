@@ -1,0 +1,8 @@
+.venv/
+.idea/
+.gigaide/
+pycache/
+*.pyc
+.pytest_cache/
+Sprint_6.iml
+allure-report/
