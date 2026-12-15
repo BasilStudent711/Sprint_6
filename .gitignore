@@ -1,7 +1,7 @@
 .venv/
 .idea/
 .gigaide/
-pycache/
+__pycache__/
 *.pyc
 .pytest_cache/
 Sprint_6.iml

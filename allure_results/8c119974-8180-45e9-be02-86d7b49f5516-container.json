@@ -1,1 +1,0 @@
-{"uuid": "abbc5af2-cf00-4b03-b166-28034ada9319", "befores": [{"name": "rent_period", "status": "passed", "start": 1797145997033, "stop": 1797145997036}], "afters": [{"name": "rent_period::<lambda>", "start": 1797145998884}], "start": 1797145997033, "stop": 1797145998884}
